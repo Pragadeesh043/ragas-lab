@@ -1,5 +1,17 @@
 # PDF Retrieval Lab
 
+## Screenshots
+
+**RAG search** with the same question and passages compared with and without reranking.
+
+![Streamlit RAG search showing index settings and answers with and without reranking](docs/screenshots/rag-comparison.png)
+
+**Ragas evaluation** showing a saved one-question run. The factual correctness score of 0.000 is the judge's recorded score for the Hogwarts answer.
+
+![Streamlit Ragas evaluation showing metric scores, the reference answer, and the model answer](docs/screenshots/ragas-evaluation.png)
+
+## Run locally
+
 Set up Python 3.11 from PowerShell in the Ragas folder.
 
 ```powershell
